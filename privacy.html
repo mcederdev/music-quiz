@@ -53,7 +53,8 @@
       <tr><td>The nickname you last used as a player</td><td>To fill it in for you next time</td></tr>
       <tr><td>A random player ID</td><td>So you rejoin your team if your phone loses connection. It is generated on your device and isn't linked to who you are.</td></tr>
       <tr><td>A random host key for each game you start</td><td>So only your browser can run the game as quiz master</td></tr>
-      <tr><td>If you are the quiz master: a copy of each game you run, with the quiz, players' nicknames and random player IDs, team names, answers, marks and scores</td><td>So the game can continue if the server restarts. It is out of use 12 hours after the game was last open, and is deleted the next time you open your quizzes after that.</td></tr>
+      <tr><td>If you use your phone as the remote: a random key for that game</td><td>So your phone can run the game, until you disconnect it on the host screen or the game is gone</td></tr>
+      <tr><td>If you are the quiz master: a copy of each game you run, with the quiz, players' nicknames and random player IDs, team names, answers, marks and scores, and the keys of any phone remotes</td><td>So the game can continue if the server restarts. It is out of use 12 hours after the game was last open, and is deleted the next time you open your quizzes after that.</td></tr>
       <tr><td>A note that this tab has joined a game (until you close the tab)</td><td>So your phone waits for the game to come back if the server restarts</td></tr>
     </table>
     <p>You can delete all of this at any time by clearing the site data for Track Night in your browser settings. Quiz files you choose to download are ordinary files on your computer that you control.</p>
@@ -64,7 +65,8 @@
     <ul>
       <li>the quiz, including songs, questions, pictures and the answer key. The answer key is never sent to players' phones before answers are checked, and a picture is only shown once the game reaches its question;</li>
       <li>the nickname and team name each player types, and their random player ID;</li>
-      <li>each team's answers, marks and scores.</li>
+      <li>each team's answers, marks and scores;</li>
+      <li>a random key for each phone the quiz master uses as remote.</li>
     </ul>
     <p>On the server this is kept in memory only. It is not written to a database or to disk there, and it is deleted when the game has been inactive for 12 hours or the server restarts, whichever comes first. The quiz master's browser keeps a copy of the game (see section 1). If the server restarts during a game, that browser sends the copy back so the game can continue. Everyone in the same game sees the nicknames, team names and scores, and during peer review a team sees the answers of the team it is marking. Please choose a nickname you're happy for the room to see.</p>
     <p><b>Pictures in a quiz.</b> A picture the quiz master uploads is shrunk in their browser and saved with the quiz. During a game the server shows it to the players in that game. If the quiz master adds a picture by pasting a link to another website instead, players' phones load the picture from that website, which can see their IP address like any website they visit. Only add pictures you have the right to use.</p>
